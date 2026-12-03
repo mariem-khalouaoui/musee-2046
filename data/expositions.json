@@ -1,0 +1,16 @@
+{
+  "salles": [
+    {
+      "slug": "climat",
+      "nom": { "fr": "Climat et océans", "en": "Climate and oceans" },
+      "expositions": [
+        {
+          "id": "climat-1",
+          "annee": 2031,
+          "titre": { "fr": "Les filets dépolluants", "en": "Depolluting nets" },
+          "texte": { "fr": "Des algues qui filtrent le plastique.", "en": "Algae that filter plastic." }
+        }
+      ]
+    }
+  ]
+}
