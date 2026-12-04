@@ -58,6 +58,10 @@ const documentaryVideos={
   2016:"/videos/health_2016_documentary_fr.mp4",
   2026:"/videos/health_2026_documentary_fr.mp4",
   2036:"/videos/health_2036_documentary_fr.mp4"
+ },
+ "INTELLIGENCE ARTIFICIELLE":{
+  2016:"/videos/2016-IA.mp4",
+  2026:"/videos/2026-IA.mp4"
  }
 };
 
