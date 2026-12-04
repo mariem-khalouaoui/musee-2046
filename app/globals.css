@@ -11,3 +11,6 @@
 body {
   @apply bg-paper text-night dark:bg-night dark:text-paper;
 }
+html {
+  scroll-behavior: smooth;
+}

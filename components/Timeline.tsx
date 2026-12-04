@@ -1,133 +1,226 @@
+"use client";
 
-const milestones = [
+import { Manrope } from "next/font/google";
+import { useEffect, useRef, useState } from "react";
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+});
+
+type Milestone = {
+  year: string;
+  title: string;
+  category: string;
+  description: string;
+  status: string;
+  future?: boolean;
+};
+
+const milestones: Milestone[] = [
   {
     year: "2006",
-    title: "The Digital Revolution",
-    category: "CONNECTIVITY",
+    title: "The Beginning of a Connected Era",
+    category: "Digital revolution",
     description:
-      "Social platforms and smartphones begin transforming how humanity communicates and shares knowledge.",
-    side: "left",
+      "The internet is transforming communication. Social networks, digital platforms and new technologies are changing how people connect and share information.",
+    status: "The beginning",
   },
   {
-    year: "2012",
-    title: "The Deep Learning Era",
-    category: "ARTIFICIAL INTELLIGENCE",
+    year: "2016",
+    title: "Technology Becomes Part of Everyday Life",
+    category: "A connected world",
     description:
-      "Deep learning breakthroughs accelerate computer vision, speech recognition and intelligent systems.",
-    side: "right",
-  },
-  {
-    year: "2020",
-    title: "A Connected Humanity",
-    category: "GLOBAL INNOVATION",
-    description:
-      "Digital collaboration, biotechnology and scientific research reshape everyday life.",
-    side: "left",
+      "Smartphones, cloud computing, connected devices and virtual assistants become increasingly present in everyday life. Technology brings the world closer together.",
+    status: "A new chapter",
   },
   {
     year: "2026",
-    title: "The Age of AI",
-    category: "INTELLIGENCE",
+    title: "The Age of Artificial Intelligence",
+    category: "Our present",
     description:
-      "AI assistants and generative systems become powerful tools for creativity, research and innovation.",
-    side: "right",
+      "Artificial intelligence, advanced robotics, space missions and medical innovation are opening new possibilities and transforming industries across the world.",
+    status: "The present",
   },
   {
-    year: "2035",
-    title: "Beyond Our Limits",
-    category: "FUTURE VISION",
+    year: "2036",
+    title: "A World Reimagined",
+    category: "Future projection",
     description:
-      "A speculative future of advanced robotics, clean energy and deeper space exploration.",
-    side: "left",
+      "Imagine a world shaped by intelligent systems, personalized medicine, cleaner energy and new frontiers in space exploration.",
+    status: "The near future",
+    future: true,
   },
   {
     year: "2046",
     title: "The Future Is Our History",
-    category: "HUMAN ACHIEVEMENT",
+    category: "Humanity’s legacy",
     description:
-      "Humanity looks back at forty years of discoveries and preserves its greatest achievements for future generations.",
-    side: "right",
+      "Looking back from 2046, we rediscover forty years of discoveries, challenges and achievements that transformed humanity and shaped the world we live in.",
+    status: "Our destination",
+    future: true,
   },
 ];
 
 export default function Timeline() {
+  const listRef = useRef<HTMLDivElement>(null);
+  const fillRef = useRef<HTMLDivElement>(null);
+  const dotEls = useRef<(HTMLSpanElement | null)[]>([]);
+  const [reached, setReached] = useState(-1);
+
+  /* The ember line fills as you scroll. Each dot lights up when the line reaches it. */
+  useEffect(() => {
+    const list = listRef.current;
+    const fill = fillRef.current;
+    if (!list || !fill) return;
+
+    let raf = 0;
+
+    const update = () => {
+      raf = 0;
+      const rect = list.getBoundingClientRect();
+      const probe = window.innerHeight * 0.6;
+      const h = Math.min(rect.height, Math.max(0, probe - rect.top));
+      fill.style.height = `${Math.max(0, h - 8)}px`;
+
+      let last = -1;
+      dotEls.current.forEach((dot, i) => {
+        if (!dot) return;
+        const d = dot.getBoundingClientRect();
+        if (d.top + d.height / 2 - rect.top <= h) last = i;
+      });
+      setReached(last);
+    };
+
+    const schedule = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, []);
+
   return (
     <section
       id="timeline"
-      className="relative overflow-hidden bg-[#0B1220] px-6 py-28 md:px-12"
+      className={`${manrope.className} scroll-mt-24 border-t border-white/5 bg-[#050505] px-6 py-28 text-white md:px-12 md:py-36`}
     >
       <div className="mx-auto max-w-7xl">
-        {/* Heading */}
-        <div className="mb-20 text-center">
-          <p className="mb-4 text-xs font-semibold tracking-[0.35em] text-cyan-400">
-            FOUR DECADES OF PROGRESS
+        <div className="max-w-3xl">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+            2006 — 2046 · The human journey
           </p>
 
-          <h2 className="text-4xl font-bold text-white md:text-6xl">
-            A journey through <span className="text-cyan-400">time.</span>
+          <h2 className="mt-5 text-4xl font-light leading-[1.05] tracking-tight md:text-6xl">
+            Forty years.
+            <span className="block text-white/40">
+              One extraordinary journey.
+            </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-slate-400 md:text-base">
-            From the digital revolution to the world of tomorrow,
-            explore the milestones that shaped humanity.
+          <p className="mt-6 max-w-2xl leading-8 text-white/55">
+            Five moments in time. Discover how technology, science and human
+            imagination have transformed our world, and what the future might
+            hold.
           </p>
         </div>
 
-        {/* Timeline */}
-        <div className="relative">
-          {/* Center line */}
-          <div className="absolute bottom-0 left-4 top-0 w-px bg-gradient-to-b from-cyan-400 via-blue-500/50 to-transparent md:left-1/2 md:-translate-x-1/2" />
-
-          <div className="space-y-12">
-            {milestones.map((item, index) => (
-              <div
-                key={item.year}
-                className={`relative flex ${
-                  index % 2 === 0
-                    ? "md:justify-start"
-                    : "md:justify-end"
-                }`}
-              >
-                {/* Timeline node */}
-                <div className="absolute left-4 top-8 z-10 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-cyan-300 bg-[#0B1220] shadow-[0_0_15px_#00D9FF] md:left-1/2" />
-
-                {/* Card */}
-                <div className="ml-10 w-full rounded-2xl border border-white/10 bg-[#111C2B]/80 p-7 transition duration-300 hover:border-cyan-400/40 md:ml-0 md:w-[44%] md:p-8">
-                  <div className="mb-5 flex items-center justify-between">
-                    <span className="text-4xl font-bold tracking-tight text-cyan-400">
-                      {item.year}
-                    </span>
-
-                    <span className="text-xs tracking-widest text-slate-500">
-                      {String(index + 1).padStart(2, "0")} / 06
-                    </span>
-                  </div>
-
-                  <p className="mb-3 text-[10px] font-semibold tracking-[0.25em] text-violet-300">
-                    {item.category}
-                  </p>
-
-                  <h3 className="text-xl font-semibold text-white md:text-2xl">
-                    {item.title}
-                  </h3>
-
-                  <p className="mt-4 text-sm leading-7 text-slate-400">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            ))}
+        <div ref={listRef} className="relative mt-20">
+          {/* Line and its glowing fill */}
+          <div
+            aria-hidden="true"
+            className="absolute bottom-0 left-[7px] top-2 w-px bg-white/10 md:left-1/2"
+          >
+            <div
+              ref={fillRef}
+              style={{ height: 0 }}
+              className="absolute left-0 top-0 w-px bg-linear-to-b from-[#EF5A43]/30 to-[#FF6A4D] shadow-[0_0_10px_1px_rgba(239,90,67,0.6)]"
+            >
+              <span className="absolute -bottom-1 left-1/2 h-2 w-2 -translate-x-1/2 rounded-full bg-[#FF8A6B] shadow-[0_0_14px_4px_rgba(239,90,67,0.7)]" />
+            </div>
           </div>
-        </div>
 
-        {/* Footer note */}
-        <div className="mt-20 text-center">
-          <p className="text-sm tracking-widest text-slate-500">
-            THE STORY DOESN'T END HERE.
-          </p>
-          <p className="mt-3 text-lg font-medium text-cyan-300">
-            The next chapter belongs to humanity.
-          </p>
+          <div className="space-y-10 md:space-y-14">
+            {milestones.map((item, i) => {
+              const on = i <= reached;
+              const left = i % 2 === 0;
+
+              return (
+                <article
+                  key={item.year}
+                  className={`relative pl-10 md:w-1/2 md:pl-0 ${
+                    left ? "md:pr-14" : "md:ml-auto md:pl-14"
+                  }`}
+                >
+                  <span
+                    ref={(el) => {
+                      dotEls.current[i] = el;
+                    }}
+                    aria-hidden="true"
+                    className={`absolute left-0 top-8 z-10 h-4 w-4 rounded-full border-4 border-[#050505] transition duration-500 motion-reduce:transition-none ${
+                      on
+                        ? "bg-[#EF5A43] shadow-[0_0_18px_rgba(239,90,67,0.7)]"
+                        : "bg-[#2a2a2c]"
+                    } ${
+                      left
+                        ? "md:left-auto md:right-[-8px]"
+                        : "md:left-[-8px] md:right-auto"
+                    }`}
+                  />
+
+                  <div
+                    className={`relative overflow-hidden rounded-3xl border bg-[#0d0d0e] p-7 transition-colors duration-500 motion-reduce:transition-none md:p-9 ${
+                      on ? "border-white/20" : "border-white/10"
+                    }`}
+                  >
+                    {/* Ember glow, appears once the line has reached this card */}
+                    <div
+                      aria-hidden="true"
+                      className={`pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_85%_80%,rgba(239,90,67,0.16),transparent_70%)] transition-opacity duration-700 motion-reduce:transition-none ${
+                        on ? "opacity-100" : "opacity-0"
+                      }`}
+                    />
+
+                    <div className="relative">
+                      <div className="flex flex-wrap items-center justify-between gap-3">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+                          {item.category}
+                        </p>
+                        <span className="rounded-full border border-white/10 px-3 py-1 text-[10px] uppercase tracking-wider text-white/50">
+                          {item.status}
+                        </span>
+                      </div>
+
+                      <p className="mt-5 text-[clamp(3rem,6vw,4.5rem)] font-light leading-none tracking-tight">
+                        {item.year}
+                      </p>
+
+                      <h3 className="mt-5 text-lg font-semibold">
+                        {item.title}
+                      </h3>
+
+                      <p className="mt-2 text-sm leading-7 text-white/55">
+                        {item.description}
+                      </p>
+
+                      {item.future && (
+                        <p className="mt-5 text-xs text-white/40">
+                          * Imagined future projection.
+                        </p>
+                      )}
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>
