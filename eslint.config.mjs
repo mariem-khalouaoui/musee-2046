@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Paquet npm autonome (JavaScript pur + tests) : il a ses propres règles.
+    "packages/**",
   ]),
 ]);
 

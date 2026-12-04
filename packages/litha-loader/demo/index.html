@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Litha Espresso Loader : démo</title>
+  <link rel="icon" href="data:," />
+  <meta name="description" content="Démonstration du loader en fenêtre modale : une machine à café Litha Espresso remplit un verre pendant le chargement." />
+  <style>
+    :root { --bg:#fbf3e6; --ink:#2a1810; --muted:#6b4a38; --accent:#c8742e; --card:#fff; --line:#e6d2b6; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); }
+    header { padding:48px 20px 24px; text-align:center; background:linear-gradient(#3a2217,#5a3624); color:#fbf3e6; }
+    header p { margin:6px auto 0; max-width:560px; color:#e9d3b8; }
+    h1 { margin:0; font-size:clamp(26px,6vw,40px); letter-spacing:-.02em; }
+    main { max-width:880px; margin:0 auto; padding:24px 16px 64px; display:grid; gap:18px; }
+    section { min-width:0; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+    h2 { margin:0 0 10px; font-size:18px; }
+    .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    label { display:inline-flex; gap:6px; align-items:center; }
+    button, select { font:inherit; }
+    button.primary, button.ghost { border-radius:99px; padding:10px 18px; border:2px solid var(--accent); cursor:pointer; font-weight:700; }
+    button.primary { background:var(--accent); color:#fff; }
+    button.ghost { background:transparent; color:var(--ink); }
+    button:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid #2a1810; outline-offset:2px; }
+    pre { margin:0; padding:14px; overflow:auto; border-radius:12px; background:#2a1810; color:#ffe9cc; font-size:13px; }
+    small { color:var(--muted); }
+    #log { min-height:1.4em; color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☕ Litha Espresso Loader</h1>
+    <p>Un loader en fenêtre modale : la machine à café remplit un verre pendant que votre application charge. JavaScript pur, sans dépendance.</p>
+  </header>
+  <main>
+    <section aria-labelledby="h-drink">
+      <h2 id="h-drink">1. Choisir la boisson</h2>
+      <div class="row" role="radiogroup" aria-label="Boisson">
+        <label><input type="radio" name="drink" value="espresso" checked /> Espresso</label>
+        <label><input type="radio" name="drink" value="long" /> Café long</label>
+        <label><input type="radio" name="drink" value="cappuccino" /> Cappuccino</label>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-run">
+      <h2 id="h-run">2. Lancer le loader</h2>
+      <div class="row">
+        <button class="primary" id="btn-indeterminate">Durée indéterminée (3 s puis terminé)</button>
+        <button class="primary" id="btn-progress">Progression réelle 0 → 100 %</button>
+        <button class="ghost" id="btn-open">Ouvrir sans fin (Échap pour fermer)</button>
+      </div>
+      <p id="log" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="h-opt">
+      <h2 id="h-opt">3. Options</h2>
+      <div class="row">
+        <label><input type="checkbox" id="opt-humor" checked /> Messages humoristiques</label>
+        <label><input type="checkbox" id="opt-sound" /> Ambiance sonore</label>
+        <label><input type="checkbox" id="opt-dismiss" /> Annulable (Échap, ×)</label>
+        <label><input type="checkbox" id="opt-reduce" /> Forcer « animations réduites »</label>
+        <label>Langue
+          <select id="opt-lang"><option value="fr">Français</option><option value="en">English</option></select>
+        </label>
+        <label>Accent <input type="color" id="opt-accent" value="#c8742e" /></label>
+        <label>Café <input type="color" id="opt-coffee" value="#3b1d0e" /></label>
+      </div>
+      <p><small>Le composant respecte aussi la préférence système « réduire les animations ».</small></p>
+    </section>
+
+    <section aria-labelledby="h-code">
+      <h2 id="h-code">4. Utilisation</h2>
+      <pre><code>import { createLoader } from "litha-espresso-modal-loader";
+
+const loader = createLoader({ drink: "cappuccino" });
+
+loader.start();            // durée indéterminée
+loader.setProgress(60);    // progression réelle (0 à 100)
+loader.complete();         // le café est prêt, la fenêtre se ferme
+
+await loader.track(fetch("/api/data")); // ou : suivre une promesse</code></pre>
+    </section>
+  </main>
+
+  <script type="module">
+    import { createLoader } from "../dist/litha-loader.esm.js";
+
+    const $ = (id) => document.getElementById(id);
+    const log = (t) => ($("log").textContent = t);
+    let loader = null;
+
+    function build() {
+      loader?.destroy();
+      loader = createLoader({
+        drink: document.querySelector("input[name=drink]:checked").value,
+        humor: $("opt-humor").checked,
+        sound: $("opt-sound").checked,
+        dismissible: $("opt-dismiss").checked,
+        reduceMotion: $("opt-reduce").checked ? true : "auto",
+        lang: $("opt-lang").value,
+        theme: { accent: $("opt-accent").value, coffee: $("opt-coffee").value },
+        onOpen: () => log("Loader ouvert"),
+        onComplete: () => log("Chargement terminé : café prêt"),
+        onClose: (info) => log(`Loader fermé (${info.reason})`),
+      });
+      window.loader = loader; // pratique dans la console : loader.setProgress(50), loader.complete()
+      return loader;
+    }
+
+    $("btn-indeterminate").onclick = async () => {
+      build();
+      await loader.track(new Promise((r) => setTimeout(r, 3000)));
+    };
+    $("btn-progress").onclick = () => {
+      build();
+      let p = 0;
+      loader.start();
+      const timer = setInterval(() => {
+        p = Math.min(100, p + 4 + Math.random() * 9);
+        loader.setProgress(p);
+        if (p >= 100) clearInterval(timer);
+      }, 280);
+      loader.on("close", () => clearInterval(timer));
+    };
+    // Ouverture sans fin : on la rend annulable, sinon la fenêtre bloquerait la page pour toujours.
+    $("btn-open").onclick = () => build().start({ dismissible: true });
+  </script>
+</body>
+</html>

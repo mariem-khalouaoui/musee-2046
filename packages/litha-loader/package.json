@@ -1,0 +1,34 @@
+{
+  "name": "litha-espresso-modal-loader",
+  "version": "1.0.0",
+  "description": "Loader en fenêtre modale : une machine à café Litha Espresso remplit un verre pendant le chargement. JavaScript pur, sans dépendance, accessible, personnalisable.",
+  "keywords": ["loader", "spinner", "modal", "coffee", "cafe", "espresso", "litha", "nuit-de-l-info", "web-component", "vanilla-js", "accessibility"],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/litha-loader.cjs",
+  "module": "./dist/litha-loader.esm.js",
+  "unpkg": "./dist/litha-loader.min.js",
+  "jsdelivr": "./dist/litha-loader.min.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./dist/litha-loader.esm.js",
+      "require": "./dist/litha-loader.cjs",
+      "default": "./dist/litha-loader.esm.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0"
+  },
+  "engines": { "node": ">=18" }
+}
