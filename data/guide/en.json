@@ -1,0 +1,122 @@
+{
+  "skip": "Skip to content",
+  "home": "Home",
+  "guide": "Guide",
+  "chiffres": "Figures",
+  "copilote": "How does the guide work?",
+  "lang": "Language",
+  "heroTitle": "2046 Museum",
+  "heroSub": "Humanity’s achievements, from 2006 to 2046. A museum open to everyone, even without Internet.",
+  "rooms": "Rooms",
+  "expos": "exhibits",
+  "visit": "Visit",
+  "askGuide": "Ask the guide a question",
+  "reel": "Real fact",
+  "imagine": "Imagined",
+  "source": "Source",
+  "back": "Back to the room",
+  "prev": "Previous",
+  "next": "Next",
+  "askAbout": "Ask the guide",
+  "video": "Guided tour video",
+  "videoOffline": "The video is only available online (it is not in the offline pack, to keep it light).",
+  "guideTitle": "The museum guide",
+  "guideIntro": "Ask a question about the exhibits. Offline, the guide still answers, directly on your device.",
+  "placeholder": "E.g. Which inventions are about water?",
+  "send": "Ask",
+  "thinking": "The guide is searching…",
+  "examples": "Examples",
+  "you": "You",
+  "guideName": "The Curator",
+  "uncertain": "Uncertain answer: check the sources below.",
+  "modes": {
+    "online": "online AI",
+    "degraded": "server without AI",
+    "offline": "offline, on the device"
+  },
+  "conf": "confidence",
+  "calls": "AI call(s)",
+  "confLevels": {
+    "haute": "high",
+    "moyenne": "medium",
+    "faible": "low"
+  },
+  "methodes": {
+    "rag-llm": "RAG + LLM",
+    "rag-extractif": "RAG without LLM",
+    "conversation": "conversation, no AI",
+    "chronologie": "timeline by year, no AI"
+  },
+  "privacyNote": "Your questions are not saved anywhere: neither on the server nor on this device.",
+  "notFound": "Exhibit not found.",
+  "docs": "Read in",
+  "details": "Sources and details",
+  "page": "page",
+  "faqLabel": "Frequent question",
+  "roomPdf": "Room guide (PDF)",
+  "roomPdfNote": "All the exhibits of the room and its frequent questions, in one light PDF (available offline).",
+  "seeInPdf": "See this card in the PDF",
+  "pages": "pages",
+  "helloDay": "Hello",
+  "helloEvening": "Good evening",
+  "statusOnline": "Museum guide · answers with AI",
+  "statusOffline": "Museum guide · answers directly on your device",
+  "online": "Online",
+  "offline": "Offline",
+  "pack": "Offline pack",
+  "todayLabel": "Today",
+  "composer": "Write your question…",
+  "tryThese": "Try for example:",
+  "followUp": "To go further:",
+  "listen": "🔊 Listen",
+  "stop": "⏹ Stop",
+  "newChat": "New conversation",
+  "curatorRole": "Your guide to the 2046 Museum, even offline",
+  "suggest": [
+    "What happened in 2012?",
+    "What can you see in the Innovations room?",
+    "Is the quantum computer real?"
+  ],
+  "suggestYears": [
+    "Which inventions between 2006 and 2020?",
+    "What happened in the 2030s?",
+    "What is there after 2040?"
+  ],
+  "infoTitle": "How does the guide work?",
+  "close": "Close",
+  "info": [
+    [
+      "What is it for?",
+      "Answering questions about the 30 inventions of the 2046 Museum. If the answer is not in the museum, it says so."
+    ],
+    [
+      "How does it answer?",
+      "It searches the museum’s cards and PDFs (RAG). Online, a small AI model rewords the answer; offline, it answers without AI, directly on your device."
+    ],
+    [
+      "Data",
+      "Only your question and the language are sent to the server. Nothing is saved: no question, no answer, no account."
+    ],
+    [
+      "AI calls",
+      "0 or 1 per question: 0 for hello, thanks, goodbye, a question by year (\"in 2007?\"), offline, or when nothing matches."
+    ],
+    [
+      "Limits",
+      "It only knows the museum. Inventions after 2026 are imagined. Check an answer with “Sources and details”."
+    ]
+  ],
+  "infoModel": "Online model",
+  "infoNoModel": "none (answers without AI)",
+  "infoPack": "Offline pack",
+  "infoDevice": "Model on the device",
+  "infoAvg": "Average time",
+  "ex": [
+    "Which inventions are about water?",
+    "Which inventions in the Health & Medicine room are imagined?",
+    "Who won the 2042 World Cup?"
+  ],
+  "welcome": "{greeting}! I am The Curator, your guide to the 2046 Museum. Ask me about the 30 inventions from 2006 to 2046: I answer from the museum's cards and PDFs, even offline.",
+  "dataError": "The museum data is not available. Connect once to download it.",
+  "packError": "The offline pack could not be downloaded (private browsing?)."
+}

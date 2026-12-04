@@ -1,0 +1,332 @@
+[
+  {
+    "id": "ex-001", "annee": 2031, "salle": "Environnement", "type": "imaginé",
+    "titre": {"fr": "Dessalement solaire", "en": "Solar desalination", "ar": "تحلية المياه بالطاقة الشمسية"},
+    "description": {
+      "fr": "Des panneaux solaires flottants transforment l'eau de mer en eau potable sans électricité du réseau.",
+      "en": "Floating solar panels turn seawater into drinking water without grid electricity.",
+      "ar": "ألواح شمسية عائمة تحوّل مياه البحر إلى مياه صالحة للشرب دون كهرباء الشبكة."
+    },
+    "mots_cles": ["eau", "water", "ماء", "mer", "sea", "بحر", "solaire", "sun", "شمس", "désert", "potable"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-001.webp"
+  },
+  {
+    "id": "ex-002", "annee": 2027, "salle": "Santé et Médecine", "type": "imaginé",
+    "titre": {"fr": "Pansement intelligent", "en": "Smart bandage", "ar": "ضمادة ذكية"},
+    "description": {
+      "fr": "Un pansement qui détecte l'infection d'une plaie et libère le bon médicament.",
+      "en": "A bandage that detects wound infection and releases the right medicine.",
+      "ar": "ضمادة تكشف التهاب الجرح وتطلق الدواء المناسب."
+    },
+    "mots_cles": ["santé", "health", "صحة", "plaie", "blessure", "wound", "جرح", "médicament", "medicine", "دواء"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-002.webp"
+  },
+  {
+    "id": "ex-003", "annee": 2039, "salle": "Exploration Spatiale", "type": "imaginé",
+    "titre": {"fr": "Base lunaire imprimée en 3D", "en": "3D-printed lunar base", "ar": "قاعدة قمرية مطبوعة بتقنية ثلاثية الأبعاد"},
+    "description": {
+      "fr": "Des robots impriment des habitats avec la poussière de la Lune.",
+      "en": "Robots print habitats using lunar dust.",
+      "ar": "روبوتات تطبع مساكن باستعمال غبار القمر."
+    },
+    "mots_cles": ["espace", "space", "فضاء", "lune", "moon", "قمر", "robot", "3d", "habitat"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-003.webp"
+  },
+  {
+    "id": "ex-004", "annee": 2006, "salle": "Santé et Médecine", "type": "réel",
+    "titre": {"fr": "Vaccin contre le papillomavirus (HPV)", "en": "HPV vaccine", "ar": "لقاح فيروس الورم الحليمي البشري"},
+    "description": {
+      "fr": "Un vaccin qui protège contre les papillomavirus responsables de la plupart des cancers du col de l'utérus.",
+      "en": "A vaccine that protects against the papillomaviruses behind most cervical cancers.",
+      "ar": "لقاح يحمي من فيروسات الورم الحليمي المسؤولة عن معظم حالات سرطان عنق الرحم."
+    },
+    "mots_cles": ["vaccin", "vaccine", "لقاح", "cancer", "سرطان", "virus", "فيروس", "santé", "health", "صحة", "hpv", "papillomavirus"],
+    "source": "FDA, approbation du Gardasil, 2006", "image": "img/ex-004.webp"
+  },
+  {
+    "id": "ex-005", "annee": 2012, "salle": "Santé et Médecine", "type": "réel",
+    "titre": {"fr": "CRISPR-Cas9, les ciseaux génétiques", "en": "CRISPR-Cas9 gene editing", "ar": "تقنية كريسبر لتعديل الجينات"},
+    "description": {
+      "fr": "Un outil qui coupe et modifie l'ADN avec précision. Ses inventrices, Emmanuelle Charpentier et Jennifer Doudna, ont reçu le prix Nobel de chimie en 2020.",
+      "en": "A tool that cuts and edits DNA precisely. Its inventors, Emmanuelle Charpentier and Jennifer Doudna, won the 2020 Nobel Prize in Chemistry.",
+      "ar": "أداة تقصّ الحمض النووي وتعدّله بدقة. نالت مخترعتاها إيمانويل شاربنتييه وجينيفر دودنا جائزة نوبل في الكيمياء سنة 2020."
+    },
+    "mots_cles": ["adn", "dna", "حمض نووي", "gène", "gene", "جين", "génétique", "genetic", "ciseaux", "nobel", "santé", "crispr", "cas9", "charpentier", "doudna"],
+    "source": "Jinek et al., Science, 2012", "image": "img/ex-005.webp"
+  },
+  {
+    "id": "ex-006", "annee": 2020, "salle": "Santé et Médecine", "type": "réel",
+    "titre": {"fr": "Vaccins à ARN messager", "en": "mRNA vaccines", "ar": "لقاحات الحمض النووي الريبي المرسال"},
+    "description": {
+      "fr": "Des vaccins qui donnent au corps les instructions pour se défendre. Développés en moins d'un an contre la COVID-19, ils ont ouvert une nouvelle ère pour les vaccins.",
+      "en": "Vaccines that give the body instructions to defend itself. Developed in under a year against COVID-19, they opened a new era for vaccines.",
+      "ar": "لقاحات تعطي الجسم تعليمات للدفاع عن نفسه. طُوّرت في أقل من عام لمواجهة كوفيد-19 وفتحت عهداً جديداً للقاحات."
+    },
+    "mots_cles": ["vaccin", "vaccine", "لقاح", "arn", "mrna", "covid", "كوفيد", "pandémie", "pandemic", "santé"],
+    "source": "Autorisations BioNTech/Pfizer et Moderna, décembre 2020", "image": "img/ex-006.webp"
+  },
+  {
+    "id": "ex-007", "annee": 2036, "salle": "Santé et Médecine", "type": "imaginé",
+    "titre": {"fr": "Diagnostic par l'haleine", "en": "Breath diagnosis", "ar": "التشخيص عبر النَّفَس"},
+    "description": {
+      "fr": "Un capteur sur smartphone analyse l'haleine et détecte des maladies en quelques secondes, sans prise de sang.",
+      "en": "A smartphone sensor analyses your breath and detects diseases in seconds, without a blood test.",
+      "ar": "مستشعر في الهاتف الذكي يحلّل النَّفَس ويكشف الأمراض في ثوانٍ دون تحليل دم."
+    },
+    "mots_cles": ["haleine", "breath", "نفس", "diagnostic", "diagnosis", "تشخيص", "capteur", "sensor", "maladie", "santé"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-007.webp"
+  },
+  {
+    "id": "ex-008", "annee": 2043, "salle": "Santé et Médecine", "type": "imaginé",
+    "titre": {"fr": "Reins imprimés en 3D", "en": "3D-printed kidneys", "ar": "كلى مطبوعة بتقنية ثلاثية الأبعاد"},
+    "description": {
+      "fr": "Des reins fabriqués à partir des cellules du patient mettent fin aux listes d'attente de greffe.",
+      "en": "Kidneys built from the patient's own cells end transplant waiting lists.",
+      "ar": "كلى مصنوعة من خلايا المريض نفسه تُنهي قوائم انتظار زراعة الأعضاء."
+    },
+    "mots_cles": ["rein", "kidney", "كلى", "greffe", "transplant", "زراعة", "organe", "organ", "3d", "santé"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-008.webp"
+  },
+  {
+    "id": "ex-009", "annee": 2008, "salle": "Environnement", "type": "réel",
+    "titre": {"fr": "Voiture électrique à batterie lithium-ion", "en": "Lithium-ion electric car", "ar": "السيارة الكهربائية ببطاريات الليثيوم"},
+    "description": {
+      "fr": "La Tesla Roadster est l'une des premières voitures électriques de série à utiliser des batteries lithium-ion, ouvrant la voie aux voitures électriques modernes.",
+      "en": "The Tesla Roadster was one of the first production electric cars to use lithium-ion batteries, paving the way for modern EVs.",
+      "ar": "كانت تسلا رودستر من أوائل السيارات الكهربائية المنتجة تجارياً التي تستعمل بطاريات الليثيوم أيون، فمهّدت الطريق للسيارات الكهربائية الحديثة."
+    },
+    "mots_cles": ["voiture", "car", "سيارة", "véhicule", "vehicle", "électrique", "electric", "كهرباء", "batterie", "battery", "lithium", "tesla"],
+    "source": "Tesla, 2008", "image": "img/ex-009.webp"
+  },
+  {
+    "id": "ex-010", "annee": 2015, "salle": "Environnement", "type": "réel",
+    "titre": {"fr": "Accord de Paris sur le climat", "en": "Paris Climate Agreement", "ar": "اتفاق باريس للمناخ"},
+    "description": {
+      "fr": "Près de 200 pays s'engagent à limiter le réchauffement climatique bien en dessous de 2 °C.",
+      "en": "Nearly 200 countries commit to limiting global warming to well below 2 °C.",
+      "ar": "تتعهّد نحو 200 دولة بحصر الاحترار المناخي في أقل بكثير من درجتين مئويتين."
+    },
+    "mots_cles": ["climat", "climate", "مناخ", "accord", "agreement", "اتفاق", "paris", "réchauffement", "warming", "co2"],
+    "source": "CCNUCC (ONU), COP21, 2015", "image": "img/ex-010.webp"
+  },
+  {
+    "id": "ex-011", "annee": 2022, "salle": "Environnement", "type": "réel",
+    "titre": {"fr": "Fusion nucléaire : premier gain d'énergie", "en": "Nuclear fusion: first energy gain", "ar": "الاندماج النووي: أول ربح في الطاقة"},
+    "description": {
+      "fr": "Au laboratoire national de Livermore (États-Unis), une expérience de fusion produit pour la première fois plus d'énergie que celle apportée par les lasers.",
+      "en": "At Lawrence Livermore National Laboratory (USA), a fusion experiment produced more energy than the lasers delivered, for the first time.",
+      "ar": "في مختبر لورنس ليفرمور الوطني بالولايات المتحدة، أنتجت تجربة اندماج لأول مرة طاقة أكثر مما زوّدتها بها أشعة الليزر."
+    },
+    "mots_cles": ["fusion", "اندماج", "nucléaire", "nuclear", "نووي", "énergie", "energy", "طاقة", "laser", "livermore"],
+    "source": "Lawrence Livermore National Laboratory (NIF), décembre 2022", "image": "img/ex-011.webp"
+  },
+  {
+    "id": "ex-012", "annee": 2037, "salle": "Environnement", "type": "imaginé",
+    "titre": {"fr": "Béton qui capture le CO2", "en": "Carbon-capturing concrete", "ar": "خرسانة تلتقط ثاني أكسيد الكربون"},
+    "description": {
+      "fr": "Les nouveaux bâtiments absorbent le CO2 de l'air au lieu d'en émettre.",
+      "en": "New buildings absorb CO2 from the air instead of emitting it.",
+      "ar": "المباني الجديدة تمتصّ ثاني أكسيد الكربون من الهواء بدل أن تطلقه."
+    },
+    "mots_cles": ["béton", "concrete", "خرسانة", "co2", "carbone", "carbon", "كربون", "bâtiment", "building", "climat"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-012.webp"
+  },
+  {
+    "id": "ex-013", "annee": 2045, "salle": "Environnement", "type": "imaginé",
+    "titre": {"fr": "Première centrale à fusion", "en": "First fusion power plant", "ar": "أول محطة طاقة اندماجية"},
+    "description": {
+      "fr": "Une centrale à fusion fournit de l'électricité propre au réseau, sans déchets à longue durée de vie.",
+      "en": "A fusion power plant supplies clean electricity to the grid, without long-lived waste.",
+      "ar": "محطة اندماج نووي تزوّد الشبكة بكهرباء نظيفة دون نفايات طويلة العمر."
+    },
+    "mots_cles": ["fusion", "اندماج", "centrale", "plant", "محطة", "électricité", "electricity", "كهرباء", "énergie", "propre"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-013.webp"
+  },
+  {
+    "id": "ex-014", "annee": 2012, "salle": "Exploration Spatiale", "type": "réel",
+    "titre": {"fr": "Découverte du boson de Higgs", "en": "Discovery of the Higgs boson", "ar": "اكتشاف بوزون هيغز"},
+    "description": {
+      "fr": "Au CERN, les physiciens confirment l'existence de la particule liée à l'origine de la masse des autres particules.",
+      "en": "At CERN, physicists confirm the particle linked to the origin of other particles' mass.",
+      "ar": "في مختبر سيرن، أكّد الفيزيائيون وجود الجسيم المرتبط بأصل كتلة الجسيمات الأخرى."
+    },
+    "mots_cles": ["higgs", "boson", "بوزون", "particule", "particle", "جسيم", "cern", "physique", "physics", "فيزياء"],
+    "source": "CERN, juillet 2012", "image": "img/ex-014.webp"
+  },
+  {
+    "id": "ex-015", "annee": 2015, "salle": "Exploration Spatiale", "type": "réel",
+    "titre": {"fr": "Ondes gravitationnelles", "en": "Gravitational waves", "ar": "موجات الجاذبية"},
+    "description": {
+      "fr": "Les détecteurs LIGO captent pour la première fois les vibrations de l'espace-temps produites par la fusion de deux trous noirs, comme l'avait prédit Einstein.",
+      "en": "The LIGO detectors capture, for the first time, ripples in spacetime produced by two merging black holes, as Einstein predicted.",
+      "ar": "رصدت كواشف ليغو لأول مرة اهتزازات الزمكان الناتجة عن اندماج ثقبين أسودين، كما تنبّأ أينشتاين."
+    },
+    "mots_cles": ["onde", "wave", "موجة", "gravitation", "gravity", "جاذبية", "einstein", "trou noir", "black hole", "ligo"],
+    "source": "LIGO/Virgo, Physical Review Letters, 2016", "image": "img/ex-015.webp"
+  },
+  {
+    "id": "ex-016", "annee": 2019, "salle": "Exploration Spatiale", "type": "réel",
+    "titre": {"fr": "Première image d'un trou noir", "en": "First image of a black hole", "ar": "أول صورة لثقب أسود"},
+    "description": {
+      "fr": "Un réseau de radiotélescopes répartis sur la Terre photographie l'ombre du trou noir au centre de la galaxie M87.",
+      "en": "A network of radio telescopes across Earth captures the shadow of the black hole at the centre of galaxy M87.",
+      "ar": "شبكة من التلسكوبات الراديوية الموزّعة على الأرض تلتقط ظلّ الثقب الأسود في مركز مجرة M87."
+    },
+    "mots_cles": ["trou noir", "black hole", "ثقب أسود", "image", "photo", "صورة", "télescope", "telescope", "تلسكوب", "galaxie"],
+    "source": "Event Horizon Telescope, avril 2019", "image": "img/ex-016.webp"
+  },
+  {
+    "id": "ex-017", "annee": 2033, "salle": "Exploration Spatiale", "type": "imaginé",
+    "titre": {"fr": "Premier équipage sur Mars", "en": "First crew on Mars", "ar": "أول طاقم على المريخ"},
+    "description": {
+      "fr": "Quatre astronautes posent le pied sur Mars et y restent un mois pour chercher des traces de vie.",
+      "en": "Four astronauts set foot on Mars and stay for a month to search for signs of life.",
+      "ar": "أربعة روّاد فضاء يطؤون أرض المريخ ويبقون فيه شهراً للبحث عن آثار حياة."
+    },
+    "mots_cles": ["mars", "المريخ", "astronaute", "astronaut", "رائد فضاء", "planète", "planet", "كوكب", "espace", "space"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-017.webp"
+  },
+  {
+    "id": "ex-018", "annee": 2044, "salle": "Exploration Spatiale", "type": "imaginé",
+    "titre": {"fr": "Télescope sur la face cachée de la Lune", "en": "Far-side lunar telescope", "ar": "تلسكوب على الوجه الخفي للقمر"},
+    "description": {
+      "fr": "Protégé des bruits radio de la Terre, il écoute les premiers instants de l'Univers.",
+      "en": "Shielded from Earth's radio noise, it listens to the first moments of the Universe.",
+      "ar": "بعيداً عن الضجيج الراديوي للأرض، يستمع إلى اللحظات الأولى من عمر الكون."
+    },
+    "mots_cles": ["télescope", "telescope", "تلسكوب", "lune", "moon", "قمر", "univers", "universe", "كون", "radio"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-018.webp"
+  },
+  {
+    "id": "ex-019", "annee": 2007, "salle": "Innovations", "type": "réel",
+    "titre": {"fr": "Le smartphone tactile", "en": "The touchscreen smartphone", "ar": "الهاتف الذكي باللمس"},
+    "description": {
+      "fr": "Avec l'iPhone, l'écran tactile remplace le clavier et Internet tient dans la poche.",
+      "en": "With the iPhone, the touchscreen replaces the keyboard and the Internet fits in your pocket.",
+      "ar": "مع الآيفون، حلّت الشاشة اللمسية محلّ لوحة المفاتيح وأصبح الإنترنت في الجيب."
+    },
+    "mots_cles": ["smartphone", "téléphone", "phone", "هاتف", "tactile", "touch", "لمس", "iphone", "internet", "mobile"],
+    "source": "Apple, 2007", "image": "img/ex-019.webp"
+  },
+  {
+    "id": "ex-020", "annee": 2016, "salle": "Intelligence Artificielle", "type": "réel",
+    "titre": {"fr": "AlphaGo bat un champion de go", "en": "AlphaGo beats a go champion", "ar": "ألفاغو يهزم بطلاً في لعبة غو"},
+    "description": {
+      "fr": "Le programme de DeepMind bat Lee Sedol, l'un des meilleurs joueurs de go, un jeu longtemps jugé trop complexe pour une machine.",
+      "en": "DeepMind's program defeats Lee Sedol, one of the best go players, in a game long thought too complex for machines.",
+      "ar": "برنامج ديب مايند يهزم لي سي-دول، أحد أفضل لاعبي غو، في لعبة اعتُبرت طويلاً أعقد من أن تتقنها آلة."
+    },
+    "mots_cles": ["ia", "ai", "ذكاء اصطناعي", "alphago", "go", "jeu", "game", "لعبة", "deepmind", "apprentissage"],
+    "source": "DeepMind, mars 2016", "image": "img/ex-020.webp"
+  },
+  {
+    "id": "ex-021", "annee": 2022, "salle": "Intelligence Artificielle", "type": "réel",
+    "titre": {"fr": "L'IA générative grand public", "en": "Generative AI for everyone", "ar": "الذكاء الاصطناعي التوليدي للجميع"},
+    "description": {
+      "fr": "Avec ChatGPT, des centaines de millions de personnes discutent avec une IA capable d'écrire, de résumer et de traduire.",
+      "en": "With ChatGPT, hundreds of millions of people chat with an AI that can write, summarise and translate.",
+      "ar": "مع تشات جي بي تي، صار مئات الملايين من الناس يحاورون ذكاءً اصطناعياً قادراً على الكتابة والتلخيص والترجمة."
+    },
+    "mots_cles": ["ia", "ai", "ذكاء اصطناعي", "chatgpt", "chatbot", "llm", "générative", "generative", "texte", "langage"],
+    "source": "OpenAI, novembre 2022", "image": "img/ex-021.webp"
+  },
+  {
+    "id": "ex-022", "annee": 2030, "salle": "Intelligence Artificielle", "type": "imaginé",
+    "titre": {"fr": "Traducteur universel", "en": "Universal translator", "ar": "المترجم الشامل"},
+    "description": {
+      "fr": "Des écouteurs traduisent une conversation en temps réel dans plus de 1 000 langues, y compris les langues peu écrites.",
+      "en": "Earbuds translate a conversation in real time in over 1,000 languages, including rarely written ones.",
+      "ar": "سمّاعات تترجم المحادثة فورياً إلى أكثر من 1000 لغة، بما فيها اللغات النادرة الكتابة."
+    },
+    "mots_cles": ["traduction", "translation", "ترجمة", "langue", "language", "لغة", "écouteurs", "earbuds", "voix", "conversation"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-022.webp"
+  },
+  {
+    "id": "ex-023", "annee": 2035, "salle": "Intelligence Artificielle", "type": "imaginé",
+    "titre": {"fr": "IA frugale hors-ligne", "en": "Offline frugal AI", "ar": "ذكاء اصطناعي مقتصد دون إنترنت"},
+    "description": {
+      "fr": "Un assistant IA tient dans un vieux téléphone et fonctionne sans Internet, partout dans le monde.",
+      "en": "An AI assistant fits in an old phone and works without the Internet, anywhere in the world.",
+      "ar": "مساعد ذكاء اصطناعي يعمل على هاتف قديم ودون إنترنت في أي مكان من العالم."
+    },
+    "mots_cles": ["ia", "ai", "ذكاء اصطناعي", "frugal", "offline", "hors-ligne", "internet", "إنترنت", "téléphone", "inclusion"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-023.webp"
+  },
+  {
+    "id": "ex-024", "annee": 2041, "salle": "Intelligence Artificielle", "type": "imaginé",
+    "titre": {"fr": "Ordinateur quantique fiable", "en": "Reliable quantum computer", "ar": "حاسوب كمّي موثوق"},
+    "description": {
+      "fr": "Un ordinateur quantique corrige ses propres erreurs et découvre de nouveaux médicaments en quelques heures.",
+      "en": "A quantum computer corrects its own errors and discovers new medicines in a few hours.",
+      "ar": "حاسوب كمّي يصحّح أخطاءه بنفسه ويكتشف أدوية جديدة في بضع ساعات."
+    },
+    "mots_cles": ["quantique", "quantum", "كمي", "ordinateur", "computer", "حاسوب", "qubit", "calcul", "médicament"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-024.webp"
+  },
+  {
+    "id": "ex-025", "annee": 2007, "salle": "Innovations", "type": "réel",
+    "titre": {"fr": "Le paiement par mobile (M-Pesa)", "en": "Mobile money (M-Pesa)", "ar": "الدفع عبر الهاتف المحمول (إم-بيسا)"},
+    "description": {
+      "fr": "Au Kenya, M-Pesa permet d'envoyer de l'argent par simple SMS, même sans compte bancaire.",
+      "en": "In Kenya, M-Pesa lets people send money by text message, even without a bank account.",
+      "ar": "في كينيا، تتيح خدمة إم-بيسا إرسال المال برسالة نصية قصيرة حتى دون حساب مصرفي."
+    },
+    "mots_cles": ["argent", "money", "مال", "paiement", "payment", "دفع", "téléphone", "هاتف", "kenya", "afrique", "banque", "sms", "m-pesa", "mpesa"],
+    "source": "Safaricom / Vodafone, 2007", "image": "img/ex-025.webp"
+  },
+  {
+    "id": "ex-026", "annee": 2008, "salle": "Innovations", "type": "réel",
+    "titre": {"fr": "Khan Academy, l'école en ligne gratuite", "en": "Khan Academy, the free online school", "ar": "أكاديمية خان، مدرسة مجانية على الإنترنت"},
+    "description": {
+      "fr": "Des milliers de vidéos et d'exercices gratuits pour apprendre les maths et les sciences, partout dans le monde.",
+      "en": "Thousands of free videos and exercises to learn maths and science, anywhere in the world.",
+      "ar": "آلاف الفيديوهات والتمارين المجانية لتعلّم الرياضيات والعلوم في أي مكان من العالم."
+    },
+    "mots_cles": ["école", "school", "مدرسة", "éducation", "education", "تعليم", "gratuit", "free", "مجاني", "vidéo", "maths", "khan"],
+    "source": "Khan Academy, 2008", "image": "img/ex-026.webp"
+  },
+  {
+    "id": "ex-027", "annee": 2012, "salle": "Innovations", "type": "réel",
+    "titre": {"fr": "Raspberry Pi", "en": "Raspberry Pi", "ar": "راسبيري باي"},
+    "description": {
+      "fr": "Un ordinateur grand comme une carte de crédit, vendu environ 35 dollars, pour apprendre la programmation.",
+      "en": "A credit-card-sized computer, sold for about 35 dollars, to learn programming.",
+      "ar": "حاسوب بحجم بطاقة الائتمان يباع بنحو 35 دولاراً لتعلّم البرمجة."
+    },
+    "mots_cles": ["ordinateur", "computer", "حاسوب", "raspberry", "programmation", "programming", "برمجة", "éducation", "électronique"],
+    "source": "Raspberry Pi Foundation, 2012", "image": "img/ex-027.webp"
+  },
+  {
+    "id": "ex-028", "annee": 2032, "salle": "Innovations", "type": "imaginé",
+    "titre": {"fr": "Internet gratuit pour chaque école", "en": "Free Internet for every school", "ar": "إنترنت مجاني لكل مدرسة"},
+    "description": {
+      "fr": "Une constellation de satellites relie gratuitement toutes les écoles rurales du monde.",
+      "en": "A satellite constellation connects every rural school in the world for free.",
+      "ar": "كوكبة من الأقمار الصناعية تربط مجاناً كل المدارس الريفية في العالم."
+    },
+    "mots_cles": ["internet", "إنترنت", "école", "school", "مدرسة", "satellite", "قمر صناعي", "rural", "gratuit", "éducation"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-028.webp"
+  },
+  {
+    "id": "ex-029", "annee": 2034, "salle": "Intelligence Artificielle", "type": "imaginé",
+    "titre": {"fr": "Lunettes de langue des signes", "en": "Sign-language glasses", "ar": "نظارات لغة الإشارة"},
+    "description": {
+      "fr": "Des lunettes traduisent la langue des signes en sous-titres, et la parole en signes animés.",
+      "en": "Glasses translate sign language into subtitles, and speech into animated signs.",
+      "ar": "نظارات تترجم لغة الإشارة إلى نص مكتوب، والكلام إلى إشارات متحركة."
+    },
+    "mots_cles": ["signes", "sign", "إشارة", "sourd", "deaf", "أصم", "lunettes", "glasses", "نظارات", "accessibilité", "handicap"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-029.webp"
+  },
+  {
+    "id": "ex-030", "annee": 2046, "salle": "Innovations", "type": "imaginé",
+    "titre": {"fr": "Bibliothèque mondiale hors-ligne", "en": "Offline world library", "ar": "مكتبة عالمية دون إنترنت"},
+    "description": {
+      "fr": "Tous les savoirs libres de l'humanité tiennent sur une petite clé et se partagent sans Internet, d'un téléphone à l'autre.",
+      "en": "All of humanity's open knowledge fits on a small drive and is shared phone to phone without the Internet.",
+      "ar": "كل المعارف الحرة للبشرية تتّسع في مفتاح صغير وتُتبادل من هاتف إلى آخر دون إنترنت."
+    },
+    "mots_cles": ["bibliothèque", "library", "مكتبة", "savoir", "knowledge", "معرفة", "hors-ligne", "offline", "partage", "livre"],
+    "source": "Musée 2046 — fiction", "image": "img/ex-030.webp"
+  }
+]

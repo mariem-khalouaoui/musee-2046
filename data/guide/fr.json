@@ -1,0 +1,122 @@
+{
+  "skip": "Aller au contenu",
+  "home": "Accueil",
+  "guide": "Guide",
+  "chiffres": "Chiffres",
+  "copilote": "Comment marche le guide ?",
+  "lang": "Langue",
+  "heroTitle": "Musée 2046",
+  "heroSub": "Les réussites de l’humanité, de 2006 à 2046. Un musée ouvert à toutes et tous, même sans Internet.",
+  "rooms": "Les salles",
+  "expos": "expositions",
+  "visit": "Visiter",
+  "askGuide": "Poser une question au guide",
+  "reel": "Fait réel",
+  "imagine": "Imaginé",
+  "source": "Source",
+  "back": "Retour à la salle",
+  "prev": "Précédente",
+  "next": "Suivante",
+  "askAbout": "Demander au guide",
+  "video": "Visite guidée en vidéo",
+  "videoOffline": "La vidéo est disponible uniquement en ligne (elle n’est pas dans le pack hors-ligne, pour rester léger).",
+  "guideTitle": "Le guide du musée",
+  "guideIntro": "Posez une question sur les expositions. Hors connexion, le guide répond quand même, directement sur votre appareil.",
+  "placeholder": "Ex. : Quelles inventions parlent de l’eau ?",
+  "send": "Demander",
+  "thinking": "Le guide cherche…",
+  "examples": "Exemples",
+  "you": "Vous",
+  "guideName": "Le Curateur",
+  "uncertain": "Réponse incertaine : vérifiez les sources ci-dessous.",
+  "modes": {
+    "online": "IA en ligne",
+    "degraded": "serveur sans IA",
+    "offline": "hors-ligne, sur l’appareil"
+  },
+  "conf": "confiance",
+  "calls": "appel(s) IA",
+  "confLevels": {
+    "haute": "haute",
+    "moyenne": "moyenne",
+    "faible": "faible"
+  },
+  "methodes": {
+    "rag-llm": "RAG + LLM",
+    "rag-extractif": "RAG sans LLM",
+    "conversation": "conversation, sans IA",
+    "chronologie": "frise par année, sans IA"
+  },
+  "privacyNote": "Vos questions ne sont enregistrées nulle part : ni sur le serveur, ni sur cet appareil.",
+  "notFound": "Exposition introuvable.",
+  "docs": "Lu dans",
+  "details": "Sources et détails",
+  "page": "page",
+  "faqLabel": "Question fréquente",
+  "roomPdf": "Guide PDF de la salle",
+  "roomPdfNote": "Toutes les fiches de la salle et ses questions fréquentes, en un PDF léger (disponible hors-ligne).",
+  "seeInPdf": "Voir la fiche dans le PDF",
+  "pages": "pages",
+  "helloDay": "Bonjour",
+  "helloEvening": "Bonsoir",
+  "statusOnline": "Guide du musée · répond avec l’IA",
+  "statusOffline": "Guide du musée · répond directement sur votre appareil",
+  "online": "En ligne",
+  "offline": "Hors ligne",
+  "pack": "Pack hors-ligne",
+  "todayLabel": "Aujourd’hui",
+  "composer": "Écrivez votre question…",
+  "tryThese": "Essayez par exemple :",
+  "followUp": "Pour aller plus loin :",
+  "listen": "🔊 Écouter",
+  "stop": "⏹ Arrêter",
+  "newChat": "Nouvelle conversation",
+  "curatorRole": "Votre guide du Musée 2046, même hors-ligne",
+  "suggest": [
+    "Que s’est-il passé en 2012 ?",
+    "Que peut-on voir dans la salle Innovations ?",
+    "Le traducteur universel est-il réel ?"
+  ],
+  "suggestYears": [
+    "Quelles inventions entre 2006 et 2020 ?",
+    "Que s’est-il passé dans les années 2030 ?",
+    "Qu’y a-t-il après 2040 ?"
+  ],
+  "infoTitle": "Comment marche le guide ?",
+  "close": "Fermer",
+  "info": [
+    [
+      "À quoi sert-il ?",
+      "Répondre aux questions sur les 30 inventions du Musée 2046. S’il ne trouve pas la réponse dans le musée, il le dit."
+    ],
+    [
+      "Comment répond-il ?",
+      "Il cherche dans les fiches et les PDF du musée (RAG). En ligne, un petit modèle d’IA reformule la réponse ; hors ligne, il répond sans IA, directement sur votre appareil."
+    ],
+    [
+      "Données",
+      "Seules votre question et la langue sont envoyées au serveur. Rien n’est enregistré : ni question, ni réponse, ni compte."
+    ],
+    [
+      "Appels à l’IA",
+      "0 ou 1 par question : 0 pour bonjour, merci, au revoir, une question par année (« en 2007 ? »), hors ligne ou si rien ne correspond."
+    ],
+    [
+      "Limites",
+      "Il ne connaît que le musée. Les inventions après 2026 sont imaginées. Vérifiez une réponse avec « Sources et détails »."
+    ]
+  ],
+  "infoModel": "Modèle en ligne",
+  "infoNoModel": "aucun (réponses sans IA)",
+  "infoPack": "Pack hors-ligne",
+  "infoDevice": "Modèle sur l’appareil",
+  "infoAvg": "Temps moyen",
+  "ex": [
+    "Quelles inventions parlent de l’eau ?",
+    "Quelles inventions de la salle Santé et Médecine sont imaginées ?",
+    "Qui a gagné la coupe du monde 2042 ?"
+  ],
+  "welcome": "{greeting} ! Je suis Le Curateur, votre guide du Musée 2046. Posez-moi une question sur les 30 inventions, de 2006 à 2046 : je réponds avec les fiches et les PDF du musée, même hors-ligne.",
+  "dataError": "Les données du musée ne sont pas disponibles. Connectez-vous une fois pour les télécharger.",
+  "packError": "Le pack hors-ligne n'a pas pu être téléchargé (navigation privée ?)."
+}
