@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071426" />
+  <title>TIME MUSEUM 2046 — Voyage à travers l'humanité</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">TM</span><span>TIME MUSEUM <small>2046 / ARCHIVES DE L'HUMANITÉ</small></span></a>
+      <div class="top-meta"><span class="live-dot"></span><span>EXPOSITION IMMERSIVE</span><span class="top-divider"></span><span id="yearTop">ANNÉES</span></div>
+      <button class="sound-btn" id="helpBtn">?</button>
+    </header>
+    <aside class="left-panel">
+      <div class="eyebrow">VOYAGE TEMPOREL <span>•</span> 01 / 05</div>
+      <h1 id="eraTitle">Choisissez<br><em>une époque</em></h1>
+      <p id="eraIntro">Choisissez directement une décennie dans le menu ou entrez par la porte correspondante. Chaque époque a son domaine et son ambiance.</p>
+      <div class="era-progress"><div class="progress-track"><div id="progressFill"></div></div><div class="progress-label"><span id="progressText">20% DU VOYAGE</span><span id="eraCount">01 — 05</span></div></div>
+      <div class="discoveries"><div class="section-label">CHOISIR UNE ÉPOQUE</div><div id="discoveryList"></div></div>
+      <button class="primary-btn" id="nextBtn"><span id="nextBtnText">ENTRER EN 2006</span><span class="btn-arrow">↗</span></button>
+      <button class="hall-btn" id="hallBtn" type="button">↶ RETOUR AU HALL</button>
+      <div class="control-hint"><span class="keycap">↑</span><span class="keycap">←</span><span class="keycap">↓</span><span class="keycap">→</span><span>SE DÉPLACER</span><span class="mouse-icon">↖</span><span>GLISSER POUR REGARDER</span></div>
+    </aside>
+    <div class="scene-caption"><span class="caption-line"></span><span id="sceneCaption">HALL CENTRAL / PORTES 2006 — 2046</span></div>
+    <div class="bottom-center"><span class="bottom-line"></span><span>UNE HISTOIRE EN CINQ ÉPOQUES</span><span class="bottom-line"></span></div>
+    <div class="object-modal" id="objectModal" aria-hidden="true">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-kicker" id="modalKicker">OBJET D'ARCHIVE / 2006</div>
+      <h2 id="modalTitle">Le premier objet</h2><p id="modalDescription"></p>
+      <div class="modal-impact"><span>SON HÉRITAGE</span><p id="modalImpact"></p></div>
+    </div>
+    <div class="help-modal" id="helpModal" aria-hidden="true">
+      <button class="modal-close" id="helpClose">×</button>
+      <div class="modal-kicker">GUIDE DU VISITEUR</div><h2>Explorez le temps.</h2>
+      <p>Dans le hall, choisissez une année dans la liste ou cliquez sur sa porte. Chaque époque contient les cinq mêmes salles : communication, objets connectés, intelligence artificielle, médecine et environnement. Choisissez une salle par sa porte ou dans la liste. Déplacez-vous avec les flèches, ZQSD ou WASD; le bouton principal avance dans les salles puis vers l'époque suivante.</p>
+      <p class="help-note">Les innovations des périodes futures sont des concepts imaginés pour cette exposition, et non des prédictions historiques.</p>
+    </div>
+    <div class="toast" id="toast">Choisissez une année dans la liste ou cliquez sur sa porte.</div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

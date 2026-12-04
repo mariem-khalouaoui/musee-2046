@@ -1,7 +1,15 @@
+
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Collections from "@/components/Collections";
+import Timeline from "@/components/Timeline";
 export default function Home() {
   return (
-    <main className="p-8">
-      <h1 className="text-3xl font-bold text-night dark:text-moon">Musée 2046</h1>
+    <main className="min-h-screen bg-[#080D16]">
+      <Navbar />
+      <Hero />
+      <Collections />
+      <Timeline />
     </main>
   );
 }
