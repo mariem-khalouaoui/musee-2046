@@ -9,40 +9,40 @@ const eras = [
 ];
 
 const domains=[
- {name:"COMMUNICATION",exhibits:[
-  {title:"Le téléphone mobile",description:"En 2006, appels, SMS et premiers usages du Web mobile rapprochent les personnes au quotidien.",impact:"Un outil personnel devient un point d'accès permanent aux échanges."},
-  {title:"Les messageries mobiles",description:"En 2016, les applications de messagerie et les réseaux sociaux prolongent les conversations au-delà des appels et des SMS.",impact:"Les échanges deviennent instantanés, visuels et continus."},
-  {title:"L'assistant conversationnel",description:"En 2026, les assistants d'IA comprennent des demandes formulées en langage naturel et aident à chercher ou produire de l'information.",impact:"La conversation devient une nouvelle interface entre humains et services numériques."},
-  {title:"La traduction universelle",description:"Cette vision de 2036 imagine des outils de traduction en temps réel qui facilitent les échanges entre langues.",impact:"Une communication plus inclusive rapproche les communautés sans effacer leurs cultures."},
-  {title:"Les archives partagées",description:"Cette vision de 2046 réunit récits, langues et savoirs dans des archives accessibles partout.",impact:"La mémoire collective devient un patrimoine que chacun peut consulter et enrichir."}
- ]},
- {name:"OBJETS CONNECTÉS",exhibits:[
-  {title:"L'appareil photo numérique",description:"En 2006, les appareils photo numériques simplifient la capture, la consultation et le partage des images.",impact:"La photographie entre dans les usages quotidiens et connectés."},
-  {title:"La montre connectée",description:"En 2016, montres et objets domestiques relient capteurs, applications et services.",impact:"Les objets personnels commencent à transmettre des informations utiles en continu."},
-  {title:"Le réseau énergétique intelligent",description:"En 2026, capteurs et logiciels coordonnent production, stockage et consommation d'électricité.",impact:"Les objets connectés peuvent contribuer à mieux équilibrer le réseau."},
-  {title:"Le bâtiment adaptatif",description:"Cette vision de 2036 imagine des bâtiments qui ajustent énergie, éclairage et récupération d'eau selon les besoins.",impact:"L'habitat devient plus sobre et réactif à son environnement."},
-  {title:"Le réseau solaire partagé",description:"Cette vision de 2046 relie panneaux solaires, stockage et quartiers au sein de réseaux coopératifs.",impact:"La connectivité soutient un accès à l'énergie plus local et mieux réparti."}
- ]},
- {name:"IA",exhibits:[
-  {title:"Les premiers algorithmes sociaux",description:"En 2006, les plateformes participatives commencent à organiser les contenus et les échanges à grande échelle.",impact:"Les choix algorithmiques influencent progressivement ce que chacun découvre en ligne."},
-  {title:"Les recommandations intelligentes",description:"En 2016, l'apprentissage automatique personnalise certains résultats, suggestions et services numériques.",impact:"Les systèmes apprennent à adapter leurs réponses aux usages."},
-  {title:"L'intelligence artificielle générative",description:"En 2026, les modèles génératifs peuvent aider à rédiger, créer des images, résumer et programmer.",impact:"Ces outils augmentent les capacités humaines tout en demandant vérification et discernement."},
-  {title:"Le diagnostic assisté",description:"Cette vision de 2036 imagine des systèmes d'IA qui aident les équipes médicales à repérer des signaux dans les données de santé.",impact:"L'IA accompagne l'expertise humaine sans remplacer la décision clinique."},
-  {title:"L'IA au service des savoirs",description:"Cette vision de 2046 imagine des assistants qui relient des archives fiables et expliquent leurs sources.",impact:"La connaissance devient plus facile à explorer, avec la transparence comme condition de confiance."}
- ]},
- {name:"MÉDECINE",exhibits:[
-  {title:"L'imagerie numérique",description:"En 2006, l'imagerie médicale numérique facilite l'archivage et le partage d'examens entre professionnels.",impact:"Les outils numériques soutiennent la coordination et le suivi des soins."},
-  {title:"Le suivi de santé connecté",description:"En 2016, capteurs portables et applications permettent de suivre certaines données de santé au quotidien.",impact:"La prévention et le suivi à distance prennent davantage de place."},
-  {title:"La médecine de précision",description:"En 2026, l'analyse de données aide la recherche et peut soutenir des diagnostics et traitements mieux adaptés.",impact:"La personnalisation progresse avec des exigences fortes de confidentialité et de validation."},
-  {title:"La bio-impression médicale",description:"Cette vision de 2036 explore la fabrication de tissus biologiques en laboratoire pour la recherche et certaines réparations.",impact:"Elle illustre le rapprochement entre ingénierie, biologie et médecine."},
-  {title:"Les soins accessibles à tous",description:"Cette vision de 2046 imagine des réseaux de prévention et de soins qui relient communautés, professionnels et savoirs médicaux.",impact:"Le progrès médical se mesure aussi à l'accès équitable et à la qualité des soins."}
- ]},
  {name:"ENVIRONNEMENT",exhibits:[
   {title:"La prise de conscience en réseau",description:"En 2006, le Web facilite la circulation d'informations et la mobilisation autour des enjeux environnementaux.",impact:"L'accès aux connaissances aide à faire émerger des actions collectives."},
   {title:"La maison économe",description:"En 2016, les objets connectés permettent de mieux piloter certains usages énergétiques du logement.",impact:"Le confort domestique commence à se conjuguer avec la maîtrise de la consommation."},
   {title:"Les énergies renouvelables",description:"En 2026, le solaire, l'éolien, le stockage et les réseaux intelligents accélèrent la transition énergétique.",impact:"La coordination devient essentielle pour intégrer une production renouvelable variable."},
   {title:"Le quartier régénératif",description:"Cette vision de 2036 imagine des quartiers sobres qui produisent de l'énergie, récupèrent l'eau et accueillent davantage de nature.",impact:"La ville cherche à restaurer le vivant plutôt qu'à seulement limiter ses impacts."},
   {title:"Le pacte du vivant",description:"Cette vision de 2046 représente des communautés qui restaurent les écosystèmes et suivent ensemble la biodiversité.",impact:"La protection du vivant devient une responsabilité partagée entre générations."}
+ ]},
+ {name:"SANTÉ ET MÉDECINE",exhibits:[
+  {title:"L'imagerie médicale numérique",description:"En 2006, l'imagerie médicale numérique facilite l'archivage et le partage d'examens entre professionnels.",impact:"Les outils numériques soutiennent la coordination et le suivi des soins."},
+  {title:"Le suivi de santé connecté",description:"En 2016, capteurs portables et applications permettent de suivre certaines données de santé au quotidien.",impact:"La prévention et le suivi à distance prennent davantage de place."},
+  {title:"La médecine de précision",description:"En 2026, l'analyse de données aide la recherche et peut soutenir des diagnostics et traitements mieux adaptés.",impact:"La personnalisation progresse avec des exigences fortes de confidentialité et de validation."},
+  {title:"La bio-impression médicale",description:"Cette vision de 2036 explore la fabrication de tissus biologiques en laboratoire pour la recherche et certaines réparations.",impact:"Elle illustre le rapprochement entre ingénierie, biologie et médecine."},
+  {title:"Les soins accessibles à tous",description:"Cette vision de 2046 imagine des réseaux de prévention et de soins qui relient communautés, professionnels et savoirs médicaux.",impact:"Le progrès médical se mesure aussi à l'accès équitable et à la qualité des soins."}
+ ]},
+ {name:"EXPLORATION SPATIALE",exhibits:[
+  {title:"Les premières explorations de Mars",description:"En 2006, les missions robotisées étudient Mars et préparent de nouvelles étapes de l'exploration planétaire.",impact:"Les sondes et robots étendent les connaissances humaines au-delà de la Terre."},
+  {title:"Les lanceurs réutilisables",description:"En 2016, les fusées réutilisables font progresser les technologies de lancement et l'accès à l'espace.",impact:"La réutilisation ouvre la voie à des missions spatiales plus fréquentes."},
+  {title:"Le retour vers la Lune",description:"En 2026, les programmes lunaires internationaux préparent de nouvelles missions habitées et robotiques.",impact:"La Lune redevient un terrain d'exploration et de coopération scientifique."},
+  {title:"Un avant-poste lunaire",description:"Cette vision de 2036 imagine un habitat scientifique temporaire installé près du pôle Sud lunaire.",impact:"Une présence durable sur la Lune permettrait d'apprendre à vivre et travailler loin de la Terre."},
+  {title:"Les missions habitées vers Mars",description:"Cette vision de 2046 imagine des missions habitées vers Mars, rendues possibles par des avancées scientifiques et une coopération internationale.",impact:"L'exploration spatiale repousse les frontières du savoir tout en exigeant une préparation considérable."}
+ ]},
+ {name:"INTELLIGENCE ARTIFICIELLE",exhibits:[
+  {title:"Les premiers algorithmes d'apprentissage",description:"En 2006, les progrès de l'apprentissage automatique permettent aux logiciels de repérer des motifs dans de grandes quantités de données.",impact:"Ces méthodes posent les bases de systèmes capables d'accomplir des tâches de plus en plus complexes."},
+  {title:"L'essor de l'apprentissage profond",description:"En 2016, l'apprentissage profond améliore la reconnaissance d'images, la compréhension de la parole et la traduction automatique.",impact:"Les machines interprètent mieux des données visuelles et sonores."},
+  {title:"L'intelligence artificielle générative",description:"En 2026, les modèles génératifs peuvent aider à rédiger, créer des images, résumer et programmer.",impact:"Ces outils augmentent les capacités humaines tout en demandant vérification et discernement."},
+  {title:"L'IA pour la recherche scientifique",description:"Cette vision de 2036 imagine des systèmes d'IA qui aident les équipes à explorer des hypothèses et analyser des données scientifiques.",impact:"L'IA accélère certaines recherches, sous le contrôle et le jugement des spécialistes."},
+  {title:"Une IA explicable et responsable",description:"Cette vision de 2046 imagine des systèmes qui rendent leurs sources, limites et décisions compréhensibles.",impact:"La transparence et la responsabilité renforcent la confiance dans les outils d'IA."}
+ ]},
+ {name:"INNOVATIONS",exhibits:[
+  {title:"Le Web participatif",description:"En 2006, les plateformes en ligne permettent à chacun de publier, partager et contribuer à des projets collectifs.",impact:"La création numérique devient accessible à un public plus large."},
+  {title:"La réalité virtuelle grand public",description:"En 2016, les casques de réalité virtuelle proposent de nouvelles façons de jouer, d'apprendre et de visiter des environnements simulés.",impact:"Les expériences immersives ouvrent de nouvelles possibilités dans la culture et la formation."},
+  {title:"Les technologies au quotidien",description:"En 2026, robots, objets connectés et nouveaux outils numériques transforment le travail et la vie quotidienne.",impact:"L'innovation rapproche les avancées techniques des usages concrets."},
+  {title:"La ville adaptative",description:"Cette vision de 2036 imagine des bâtiments sobres, des mobilités partagées et des services urbains coordonnés.",impact:"Des innovations complémentaires contribuent à des villes plus vivables."},
+  {title:"Le savoir partagé",description:"Cette vision de 2046 imagine des archives, des outils et des ressources éducatives accessibles à tous.",impact:"L'innovation prend tout son sens lorsqu'elle élargit l'accès au savoir et aux opportunités."}
  ]}
 ];
 
