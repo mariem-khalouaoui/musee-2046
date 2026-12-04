@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071326" />
+    <title>Musée 2046 · Innovations 2006-2007</title>
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="track" aria-label="Parcours des innovations de 2006 à 2007">
+      <div id="stage">
+        <header class="topbar">
+          <a class="brand" href="/museum/index.html" aria-label="Retour au Musée 2046">
+            <span class="brand-mark">M</span>
+            <span class="brand-name">MUSÉE 2046<small>ARCHIVES DU FUTUR</small></span>
+          </a>
+          <div class="collection-label"><span>COLLECTION</span>INNOVATIONS <b>2006 — 2007</b></div>
+        </header>
+
+        <section class="story" aria-live="polite">
+          <p class="story-kicker"><span class="pulse"></span><span id="slideYear">INNOVATION · 2006</span></p>
+          <h1 id="slideTitle">Le cloud à la demande</h1>
+          <p id="slideSummary">AWS rend le stockage et le calcul accessibles à grande échelle.</p>
+          <div class="story-rule"><span></span><span>UNE NOUVELLE ÈRE COMMENCE</span></div>
+        </section>
+
+        <div id="deck" aria-label="Galerie des innovations">
+          <figure class="card" data-year="2006" data-title="Le cloud à la demande" data-summary="AWS rend le stockage et le calcul accessibles à grande échelle.">
+            <img alt="AWS et l'essor du cloud computing en 2006" src="images/1.jpg" />
+          </figure>
+          <figure class="card" data-year="2006" data-title="Le génome en accéléré" data-summary="Le séquençage NGS réduit le coût et le temps nécessaires pour lire l'ADN.">
+            <img alt="Le séquençage ADN NGS à haut débit en 2006" src="images/2.jpg" />
+          </figure>
+          <figure class="card" data-year="2006" data-title="La conversation en temps réel" data-summary="Twitter popularise le partage instantané de messages à l'échelle mondiale.">
+            <img alt="Le lancement de Twitter et du microblogging en 2006" src="images/3.jpg" />
+          </figure>
+          <figure class="card" data-year="2007" data-title="L'argent dans la poche" data-summary="M-Pesa permet d'envoyer et de recevoir de l'argent depuis un téléphone mobile.">
+            <img alt="M-Pesa et le paiement mobile au Kenya en 2007" src="images/4.jpg" />
+          </figure>
+          <figure class="card" data-year="2007" data-title="Le téléphone devient tactile" data-summary="Le smartphone tactile transforme l'accès à Internet et aux services numériques.">
+            <img alt="Le smartphone tactile et l'Internet mobile en 2007" src="images/5.jpg" />
+          </figure>
+        </div>
+
+        <nav id="controls" aria-label="Navigation dans les innovations">
+          <div class="counter"><b id="cur">01</b><span>/ 05</span></div>
+          <div class="progress-track" role="progressbar" aria-label="Progression du parcours" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+            <span id="progressFill"></span>
+          </div>
+          <div id="steps" aria-label="Choisir une innovation"></div>
+          <div class="control-buttons">
+            <button id="up" type="button" aria-label="Innovation précédente">↑</button>
+            <button id="dn" type="button" aria-label="Innovation suivante">↓</button>
+          </div>
+        </nav>
+
+        <footer class="footer">
+          <a href="/museum/index.html">← RETOUR À L’EXPOSITION</a>
+          <div class="scroll-hint"><span class="mouse-mark"></span>FAITES DÉFILER POUR EXPLORER</div>
+          <span class="footer-count">2006 <i></i> 2007</span>
+        </footer>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

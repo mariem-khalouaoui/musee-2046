@@ -258,7 +258,7 @@ export default function Collections() {
           continue;
         }
         const a = (1 - s.life / s.max) * 0.9;
-        ctx.fillStyle = `rgba(255,125,92,${a})`;
+        ctx.fillStyle = `rgba(140,236,248,${a})`;
         ctx.beginPath();
         ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
         ctx.fill();
@@ -291,11 +291,11 @@ export default function Collections() {
         {/* Ember glow, only visible where the card is revealed */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_72%_62%,rgba(239,90,67,0.16),transparent_70%)]"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_72%_62%,rgba(125,232,245,0.20),transparent_70%)]"
         />
 
         <div className="relative min-w-0">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
             Collection {c.number} · {c.label}
           </p>
           <h3 className="mt-3 break-words text-[clamp(1.75rem,2.9vw,2.9rem)] font-light leading-[0.98] tracking-tight">
@@ -307,7 +307,7 @@ export default function Collections() {
           </p>
           <Link
             href="/explore"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white/70 transition hover:text-[#EF5A43] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF5A43]"
+            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white/70 transition hover:text-[#7DE8F5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7DE8F5]"
           >
             Open collection
             <span aria-hidden="true">→</span>
@@ -320,7 +320,7 @@ export default function Collections() {
               key={item.title}
               className="flex gap-4 border-b border-white/10 py-2"
             >
-              <span className="pt-0.5 font-mono text-[11px] text-[#EF5A43]">
+              <span className="pt-0.5 font-mono text-[11px] text-[#7DE8F5]">
                 {String(n + 1).padStart(2, "0")}
               </span>
               <div>
@@ -346,7 +346,7 @@ export default function Collections() {
         <div className="mx-auto max-w-7xl">
           <h2 className="max-w-2xl text-3xl font-light leading-tight md:text-4xl">
             Humanity never lacked ideas. It remembers{" "}
-            <span className="text-[#EF5A43]">the ones that worked.</span>
+            <span className="text-[#7DE8F5]">the ones that worked.</span>
           </h2>
           <div className="mt-12 grid gap-6">{collections.map(renderCard)}</div>
         </div>
@@ -378,7 +378,7 @@ export default function Collections() {
               <span
                 aria-hidden="true"
                 className={`h-1 w-1 rounded-full ${
-                  i <= active ? "bg-[#EF5A43]" : "bg-white/30"
+                  i <= active ? "bg-[#7DE8F5]" : "bg-white/30"
                 }`}
               />
               {c.short}
@@ -402,8 +402,8 @@ export default function Collections() {
           className="pointer-events-none absolute inset-y-0 left-[60%] z-[5] flex items-center pb-20"
         >
           <div className="relative h-[calc(min(58svh,390px)+90px)] w-[2px]">
-            <div className="absolute inset-y-0 -inset-x-20 bg-[radial-gradient(50%_50%_at_50%_50%,rgba(239,90,67,0.22),transparent_70%)]" />
-            <div className="absolute inset-0 rounded-full bg-linear-to-b from-transparent via-[#FF6A4D] to-transparent shadow-[0_0_14px_3px_rgba(239,90,67,0.6)]" />
+            <div className="absolute inset-y-0 -inset-x-20 bg-[radial-gradient(50%_50%_at_50%_50%,rgba(125,232,245,0.20),transparent_70%)]" />
+            <div className="absolute inset-0 rounded-full bg-linear-to-b from-transparent via-[#A5F3FC] to-transparent shadow-[0_0_14px_3px_rgba(125,232,245,0.6)]" />
           </div>
         </div>
 
@@ -416,14 +416,14 @@ export default function Collections() {
         {/* Closing line */}
         <p className="absolute bottom-[11%] left-[max(3rem,calc((100vw-80rem)/2))] z-10 max-w-2xl text-xl md:text-2xl">
           Humanity never lacked ideas. It remembers{" "}
-          <span className="text-[#EF5A43]">the ones that worked.</span>
+          <span className="text-[#7DE8F5]">the ones that worked.</span>
         </p>
 
         <button
           type="button"
           aria-label="Back to top"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="absolute bottom-6 right-6 z-10 grid h-14 w-14 place-items-center rounded-full border border-white/15 bg-black/60 text-white backdrop-blur transition hover:border-[#EF5A43] hover:text-[#EF5A43] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF5A43]"
+          className="absolute bottom-6 right-6 z-10 grid h-14 w-14 place-items-center rounded-full border border-white/15 bg-black/60 text-white backdrop-blur transition hover:border-[#7DE8F5] hover:text-[#7DE8F5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7DE8F5]"
         >
           <svg
             width="18"

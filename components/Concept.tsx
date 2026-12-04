@@ -39,7 +39,7 @@ export default function Concept({ lang = "fr" }: { lang?: Lang }) {
     >
       <div className="mx-auto grid max-w-7xl gap-14 md:grid-cols-2 md:items-center">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
             {t.label}
           </p>
 
@@ -58,17 +58,17 @@ export default function Concept({ lang = "fr" }: { lang?: Lang }) {
         <div className="relative flex min-h-80 items-center overflow-hidden rounded-3xl border border-white/10 bg-[#0d0d0e] p-8 md:p-12">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_15%_55%,rgba(239,90,67,0.16),transparent_70%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_15%_55%,rgba(125,232,245,0.20),transparent_70%)]"
           />
 
           {/* Glowing line, like the one in the collections */}
           <div
             aria-hidden="true"
-            className="absolute inset-y-8 left-8 w-[2px] rounded-full bg-linear-to-b from-transparent via-[#FF6A4D] to-transparent shadow-[0_0_14px_3px_rgba(239,90,67,0.6)] md:left-10"
+            className="absolute inset-y-8 left-8 w-[2px] rounded-full bg-linear-to-b from-transparent via-[#A5F3FC] to-transparent shadow-[0_0_14px_3px_rgba(125,232,245,0.6)] md:left-10"
           />
 
           <div className="relative pl-8 md:pl-10">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
               Museum 2046
             </p>
 

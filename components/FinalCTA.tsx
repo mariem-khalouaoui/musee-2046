@@ -15,15 +15,15 @@ export default function FinalCTA() {
       {/* Ember glow and a thin glowing line on the top edge */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(239,90,67,0.14),transparent_60%)]"
+        className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(125,232,245,0.12),transparent_60%)]"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#EF5A43]/60 to-transparent"
+        className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#7DE8F5]/60 to-transparent"
       />
 
       <div className="mx-auto max-w-4xl">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
           Your journey starts here
         </p>
 
