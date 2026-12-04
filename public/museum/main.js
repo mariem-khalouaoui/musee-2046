@@ -39,13 +39,32 @@ const domains=[
   {title:"Une IA explicable et responsable",description:"Cette vision de 2046 imagine des systèmes qui rendent leurs sources, limites et décisions compréhensibles.",impact:"La transparence et la responsabilité renforcent la confiance dans les outils d'IA."}
  ]},
  {name:"INNOVATIONS",exhibits:[
-  {title:"Le Web participatif",description:"En 2006, les plateformes en ligne permettent à chacun de publier, partager et contribuer à des projets collectifs.",impact:"La création numérique devient accessible à un public plus large."},
+  {title:"Les innovations marquantes de 2006-2007",description:"Découvrez cinq innovations qui ont marqué cette période : AWS, le séquençage ADN NGS, Twitter, M-Pesa et le smartphone tactile.",impact:"Ces avancées ont transformé le cloud, la recherche génétique, les réseaux sociaux, les paiements mobiles et les usages du téléphone."},
   {title:"La réalité virtuelle grand public",description:"En 2016, les casques de réalité virtuelle proposent de nouvelles façons de jouer, d'apprendre et de visiter des environnements simulés.",impact:"Les expériences immersives ouvrent de nouvelles possibilités dans la culture et la formation."},
   {title:"Les technologies au quotidien",description:"En 2026, robots, objets connectés et nouveaux outils numériques transforment le travail et la vie quotidienne.",impact:"L'innovation rapproche les avancées techniques des usages concrets."},
   {title:"La ville adaptative",description:"Cette vision de 2036 imagine des bâtiments sobres, des mobilités partagées et des services urbains coordonnés.",impact:"Des innovations complémentaires contribuent à des villes plus vivables."},
   {title:"Le savoir partagé",description:"Cette vision de 2046 imagine des archives, des outils et des ressources éducatives accessibles à tous.",impact:"L'innovation prend tout son sens lorsqu'elle élargit l'accès au savoir et aux opportunités."}
  ]}
 ];
+
+const documentaryVideos={
+ ENVIRONNEMENT:{
+  2006:"/videos/environment_2006_documentary_fr.mp4",
+  2016:"/videos/environment_2016_documentary_fr.mp4",
+  2036:"/videos/environment_2036_documentary_fr.mp4",
+  2046:"/videos/environment_2046_documentary_fr.mp4"
+ },
+ "SANTÉ ET MÉDECINE":{
+  2006:"/videos/health_2006_documentary_fr.mp4",
+  2016:"/videos/health_2016_documentary_fr.mp4",
+  2026:"/videos/health_2026_documentary_fr.mp4",
+  2036:"/videos/health_2036_documentary_fr.mp4"
+ },
+ "INTELLIGENCE ARTIFICIELLE":{
+  2016:"/videos/2016-IA.mp4",
+  2026:"/videos/2026-IA.mp4"
+ }
+};
 
 const canvas=document.querySelector('#scene');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
@@ -254,8 +273,34 @@ function updateHubUI(){
  document.querySelector('#nextBtnText').textContent=(isUnlocked(eras[selectedEra].year)?'ENTRER EN ':'JOUER POUR ENTRER EN ')+eras[selectedEra].year;
  document.querySelector('#toast').textContent='Choisissez une année dans la liste ou cliquez sur sa porte.';
 }
-function showArtifact(i){const exhibit=domains[selectedDomain].exhibits[current];document.querySelector('#modalKicker').textContent=domains[selectedDomain].name+' / '+eras[current].year;document.querySelector('#modalTitle').textContent=exhibit.title;document.querySelector('#modalDescription').textContent=exhibit.description;document.querySelector('#modalImpact').textContent=exhibit.impact;document.querySelector('#objectModal').classList.add('open');document.querySelector('#objectModal').setAttribute('aria-hidden','false')}
-function closeArtifact(){document.querySelector('#objectModal').classList.remove('open');document.querySelector('#objectModal').setAttribute('aria-hidden','true')}
+function showArtifact(i){
+ const exhibit=domains[selectedDomain].exhibits[current],domain=domains[selectedDomain],era=eras[current],video=document.querySelector('#roomVideo'),videoContainer=document.querySelector('#roomVideoContainer'),videoPath=documentaryVideos[domain.name]?.[era.year];
+ document.querySelector('#modalKicker').textContent=domain.name+' / '+era.year;
+ document.querySelector('#modalTitle').textContent=exhibit.title;
+ document.querySelector('#modalDescription').textContent=exhibit.description;
+ document.querySelector('#modalImpact').textContent=exhibit.impact;
+ document.querySelector('#innovationArchiveLink').hidden=selectedDomain!==4||current!==0;
+ if(videoPath){
+  document.querySelector('#roomVideoTitle').textContent='DOCUMENTAIRE / '+domain.name+' / '+era.year;
+  video.setAttribute('aria-label','Documentaire '+domain.name.toLowerCase()+' '+era.year);
+  video.src=videoPath;
+  videoContainer.hidden=false;
+  video.load();
+ }else{
+  videoContainer.hidden=true;
+ }
+ document.querySelector('#objectModal').classList.add('open');
+ document.querySelector('#objectModal').setAttribute('aria-hidden','false');
+}
+function closeArtifact(){
+ const video=document.querySelector('#roomVideo');
+ video.pause();
+ video.removeAttribute('src');
+ video.load();
+ document.querySelector('#roomVideoContainer').hidden=true;
+ document.querySelector('#objectModal').classList.remove('open');
+ document.querySelector('#objectModal').setAttribute('aria-hidden','true');
+}
 function enterEraNow(i){current=i;selectedEra=i;selectedDomain=0;closeArtifact();buildEra(current)}
 /* Barrière : une époque ne s'ouvre qu'après réussite de son jeu « Break the Future » (voir gate.js) */
 function enterEra(i){const year=eras[i].year;if(isUnlocked(year)){enterEraNow(i);return}closeArtifact();requireGame(year,()=>enterEraNow(i),()=>{if(hubMode)updateHubUI()})}

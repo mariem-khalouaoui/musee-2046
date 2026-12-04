@@ -54,7 +54,7 @@ export default function Navbar() {
           className="text-lg font-bold tracking-[0.2em] text-white"
           onClick={() => setMenuOpen(false)}
         >
-          MUSEUM<span className="text-[#EF5A43]">.</span>2046
+          MUSEUM<span className="text-[#7DE8F5]">.</span>2046
         </Link>
 
         {/* Desktop navigation */}
@@ -75,7 +75,7 @@ export default function Navbar() {
                   <span
                     aria-hidden="true"
                     className={`h-1 w-1 rounded-full ${
-                      on ? "bg-[#EF5A43]" : "bg-white/30"
+                      on ? "bg-[#7DE8F5]" : "bg-white/30"
                     }`}
                   />
                   {link.label}
@@ -102,7 +102,7 @@ export default function Navbar() {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
-          className="rounded-full border border-white/15 bg-black/50 px-4 py-2 text-sm text-white transition hover:border-[#EF5A43] md:hidden"
+          className="rounded-full border border-white/15 bg-black/50 px-4 py-2 text-sm text-white transition hover:border-[#7DE8F5] md:hidden"
         >
           {menuOpen ? "Close" : "Menu"}
         </button>
@@ -127,7 +127,7 @@ export default function Navbar() {
                   <span
                     aria-hidden="true"
                     className={`h-1.5 w-1.5 rounded-full ${
-                      on ? "bg-[#EF5A43]" : "bg-white/30"
+                      on ? "bg-[#7DE8F5]" : "bg-white/30"
                     }`}
                   />
                   {link.label}

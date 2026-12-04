@@ -94,7 +94,7 @@ export default function Hero({ lang = "fr" }: { lang?: Lang }) {
 
           <Link
             href="/guide"
-            className="rounded-full border border-white/20 bg-black/40 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-[#EF5A43] hover:text-[#EF5A43] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#EF5A43]"
+            className="rounded-full border border-white/20 bg-black/40 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-[#7DE8F5] hover:text-[#7DE8F5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7DE8F5]"
           >
             {t.guide}
           </Link>
@@ -112,7 +112,7 @@ export default function Hero({ lang = "fr" }: { lang?: Lang }) {
             >
               <span
                 aria-hidden="true"
-                className="h-1 w-1 rounded-full bg-[#EF5A43]"
+                className="h-1 w-1 rounded-full bg-[#7DE8F5]"
               />
               {theme[lang]}
             </li>

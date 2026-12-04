@@ -114,7 +114,7 @@ export default function Timeline() {
     >
       <div className="mx-auto max-w-7xl">
         <div className="max-w-3xl">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
             2006 — 2046 · The human journey
           </p>
 
@@ -141,7 +141,7 @@ export default function Timeline() {
             <div
               ref={fillRef}
               style={{ height: 0 }}
-              className="absolute left-0 top-0 w-px bg-linear-to-b from-[#EF5A43]/30 to-[#FF6A4D] shadow-[0_0_10px_1px_rgba(239,90,67,0.6)]"
+              className="absolute left-0 top-0 w-px bg-linear-to-b from-[#7DE8F5]/30 to-[#A5F3FC] shadow-[0_0_10px_1px_rgba(125,232,245,0.6)]"
             >
               <span className="absolute -bottom-1 left-1/2 h-2 w-2 -translate-x-1/2 rounded-full bg-[#FF8A6B] shadow-[0_0_14px_4px_rgba(239,90,67,0.7)]" />
             </div>
@@ -166,7 +166,7 @@ export default function Timeline() {
                     aria-hidden="true"
                     className={`absolute left-0 top-8 z-10 h-4 w-4 rounded-full border-4 border-[#050505] transition duration-500 motion-reduce:transition-none ${
                       on
-                        ? "bg-[#EF5A43] shadow-[0_0_18px_rgba(239,90,67,0.7)]"
+                        ? "bg-[#7DE8F5] shadow-[0_0_18px_rgba(239,90,67,0.7)]"
                         : "bg-[#2a2a2c]"
                     } ${
                       left
@@ -183,14 +183,14 @@ export default function Timeline() {
                     {/* Ember glow, appears once the line has reached this card */}
                     <div
                       aria-hidden="true"
-                      className={`pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_85%_80%,rgba(239,90,67,0.16),transparent_70%)] transition-opacity duration-700 motion-reduce:transition-none ${
+                      className={`pointer-events-none absolute inset-0 bg-[radial-gradient(70%_90%_at_85%_80%,rgba(125,232,245,0.20),transparent_70%)] transition-opacity duration-700 motion-reduce:transition-none ${
                         on ? "opacity-100" : "opacity-0"
                       }`}
                     />
 
                     <div className="relative">
                       <div className="flex flex-wrap items-center justify-between gap-3">
-                        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#EF5A43]">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#7DE8F5]">
                           {item.category}
                         </p>
                         <span className="rounded-full border border-white/10 px-3 py-1 text-[10px] uppercase tracking-wider text-white/50">
