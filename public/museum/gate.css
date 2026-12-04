@@ -1,0 +1,48 @@
+/* Barrière « jeu » du musée (voir gate.js). Reprend les variables et polices de style.css. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* repères dans la liste des années */
+.era-choice .gate-state{margin-left:auto;display:inline-flex;align-items:center;font-style:normal}
+.era-choice .gate-state.is-locked{color:#c5d5e7aa}
+.era-choice .gate-state.is-open{color:#6ee7a8}
+
+.gate{--gate-accent:var(--cyan);position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:14px;background:rgba(4,10,22,.8);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.gate[hidden],.gate [hidden]{display:none!important}
+
+/* vue 1 : fenêtre « relève le défi » */
+.gate-card{width:min(560px,94vw);max-height:94vh;overflow:auto;padding:28px 28px 24px;border:1px solid color-mix(in srgb,var(--gate-accent) 60%,transparent);border-radius:16px;background:linear-gradient(160deg,#0d2240f2,#08172af5);box-shadow:0 0 0 1px #ffffff10,0 0 46px color-mix(in srgb,var(--gate-accent) 28%,transparent),0 24px 60px #000a}
+.gate-kicker{font:700 9px Orbitron,sans-serif;letter-spacing:3px;color:var(--gate-accent)}
+.gate-title{margin:10px 0 14px;font:700 22px/1.25 Orbitron,sans-serif;color:var(--ink)}
+.gate-game{display:inline-block;padding:6px 12px;border:1px solid color-mix(in srgb,var(--gate-accent) 55%,transparent);border-radius:999px;background:color-mix(in srgb,var(--gate-accent) 14%,transparent);font:700 10px Orbitron,sans-serif;letter-spacing:2px;color:var(--gate-accent)}
+.gate-slogan{margin:14px 0 0;font-size:14px;line-height:1.55;color:#dbe6f6}
+.gate-text{margin:12px 0 0;font-size:14px;line-height:1.6;color:var(--muted)}
+.gate-controls{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:#ffffff0d;font:500 12px 'DM Sans',sans-serif;line-height:1.5;color:#c5d5e7}
+.gate-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+.gate-btn{min-height:42px;padding:0 20px;border-radius:999px;border:1px solid #ffffff3b;font:700 10px Orbitron,sans-serif;letter-spacing:2px;cursor:pointer;transition:.2s}
+.gate-btn-main{border-color:var(--gate-accent);background:var(--gate-accent);color:#04101f;box-shadow:0 0 22px color-mix(in srgb,var(--gate-accent) 45%,transparent)}
+.gate-btn-main:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.gate-btn-ghost{background:transparent;color:#c5d5e7}
+.gate-btn-ghost:hover{border-color:var(--gate-accent);color:var(--gate-accent)}
+.gate-btn:focus-visible,.gate-close:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* vue 2 : le jeu dans la fenêtre */
+.gate-play{display:flex;flex-direction:column;width:min(1120px,97vw);height:min(880px,95vh);overflow:hidden;border:1px solid color-mix(in srgb,var(--gate-accent) 60%,transparent);border-radius:14px;background:#070616;box-shadow:0 0 46px color-mix(in srgb,var(--gate-accent) 28%,transparent),0 24px 60px #000a}
+.gate-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px;padding:0 6px 0 16px;background:#0a1830;border-bottom:1px solid #ffffff1c}
+.gate-bar-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 10px Orbitron,sans-serif;letter-spacing:2px;color:var(--gate-accent)}
+.gate-close{width:36px;height:36px;border:0;border-radius:50%;background:transparent;font-size:24px;line-height:1;color:#c5d5e7;cursor:pointer}
+.gate-close:hover{background:#ffffff18;color:#fff}
+.gate-frame{flex:1;min-height:0;width:100%;border:0;background:#070616}
+.gate-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:10px 16px;background:#0a1830;border-top:1px solid #ffffff1c}
+.gate-foot .gate-actions{margin:0}
+.gate-status{flex:1;min-width:200px;font:600 13px 'DM Sans',sans-serif;line-height:1.4;color:#c5d5e7}
+.gate-status.is-win{color:#6ee7a8}
+.gate-status.is-lose{color:#fda38a}
+
+@media (max-width:640px){
+  .gate-card{padding:22px 18px 18px}
+  .gate-title{font-size:18px}
+  .gate-play{width:100vw;height:100dvh;border-radius:0}
+  .gate{padding:0}
+}
+@media (prefers-reduced-motion:reduce){.gate-btn{transition:none}.gate-btn-main:hover{transform:none}}

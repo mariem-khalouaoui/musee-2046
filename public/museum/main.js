@@ -1,4 +1,5 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import { gateBadge, isUnlocked, requireGame } from './gate.js';
 
 const eras = [
  {year:2006,domain:"COMMUNICATION",title:"L'aube<br><em>numérique</em>",intro:"Le monde se connecte. Les technologies numériques commencent à transformer notre quotidien.",caption:"GALERIE 01 / LES PREMIERS PAS DU NUMÉRIQUE",theme:0x183d56,accent:0x7ce8f2,discoveries:["Téléphones mobiles et appareils photo numériques","L'essor du Web participatif","Les débuts des réseaux sociaux"],objects:[{name:"Le téléphone mobile",kind:"COMMUNICATION / 2006",desc:"Le téléphone mobile devient un compagnon du quotidien. Appels, SMS et premiers usages d'Internet mobile rapprochent les personnes.",impact:"Il prépare l'arrivée du smartphone et transforme durablement notre façon de communiquer."},{name:"L'appareil photo numérique",kind:"IMAGE / 2006",desc:"La photographie numérique rend la capture et le partage des images plus accessibles. Les clichés peuvent être visualisés immédiatement.",impact:"La photo devient un langage quotidien et ouvre la voie aux plateformes de partage."},{name:"Le Web participatif",kind:"INTERNET / 2006",desc:"Les internautes ne sont plus seulement lecteurs : ils publient, commentent et construisent des communautés en ligne.",impact:"Une nouvelle culture de la participation et de la création collective émerge."}]},
@@ -249,13 +250,15 @@ function updateHubUI(){
  document.querySelector('.eyebrow').innerHTML='HALL CENTRAL <span>•</span> 2046';
  document.querySelector('.section-label').textContent='CHOISIR UNE ÉPOQUE';
  document.querySelector('#hallBtn').classList.remove('visible');
- document.querySelector('#discoveryList').innerHTML=eras.map((e,i)=>`<button class="discovery menu-choice era-choice${i===selectedEra?' selected':''}" type="button" data-era="${i}" aria-pressed="${i===selectedEra}"><b>0${i+1}</b><span>${e.year}</span></button>`).join('');
- document.querySelector('#nextBtnText').textContent='ENTRER EN '+eras[selectedEra].year;
+ document.querySelector('#discoveryList').innerHTML=eras.map((e,i)=>`<button class="discovery menu-choice era-choice${i===selectedEra?' selected':''}" type="button" data-era="${i}" aria-pressed="${i===selectedEra}"><b>0${i+1}</b><span>${e.year}</span>${gateBadge(e.year)}</button>`).join('');
+ document.querySelector('#nextBtnText').textContent=(isUnlocked(eras[selectedEra].year)?'ENTRER EN ':'JOUER POUR ENTRER EN ')+eras[selectedEra].year;
  document.querySelector('#toast').textContent='Choisissez une année dans la liste ou cliquez sur sa porte.';
 }
 function showArtifact(i){const exhibit=domains[selectedDomain].exhibits[current];document.querySelector('#modalKicker').textContent=domains[selectedDomain].name+' / '+eras[current].year;document.querySelector('#modalTitle').textContent=exhibit.title;document.querySelector('#modalDescription').textContent=exhibit.description;document.querySelector('#modalImpact').textContent=exhibit.impact;document.querySelector('#objectModal').classList.add('open');document.querySelector('#objectModal').setAttribute('aria-hidden','false')}
 function closeArtifact(){document.querySelector('#objectModal').classList.remove('open');document.querySelector('#objectModal').setAttribute('aria-hidden','true')}
-function enterEra(i){current=i;selectedEra=i;selectedDomain=0;closeArtifact();buildEra(current)}
+function enterEraNow(i){current=i;selectedEra=i;selectedDomain=0;closeArtifact();buildEra(current)}
+/* Barrière : une époque ne s'ouvre qu'après réussite de son jeu « Break the Future » (voir gate.js) */
+function enterEra(i){const year=eras[i].year;if(isUnlocked(year)){enterEraNow(i);return}closeArtifact();requireGame(year,()=>enterEraNow(i),()=>{if(hubMode)updateHubUI()})}
 function enterDomainRoom(eraIndex,domainIndex){current=eraIndex;selectedEra=eraIndex;selectedDomain=domainIndex;closeArtifact();buildDomainRoom(current,selectedDomain)}
 function nextEra(){closeArtifact();if(hubMode){enterEra(selectedEra);return}if(eraHubMode){enterDomainRoom(current,selectedDomain);return}if(selectedDomain<domains.length-1){enterDomainRoom(current,selectedDomain+1);return}if(current<eras.length-1){enterEra(current+1);return}enterEra(0)}
 document.querySelector('#discoveryList').addEventListener('click',e=>{const choice=e.target.closest('[data-era]');if(choice){selectedEra=Number(choice.dataset.era);updateHubUI();return}const domainChoice=e.target.closest('[data-domain]');if(domainChoice){selectedDomain=Number(domainChoice.dataset.domain);updateEraHubUI(current)}});
